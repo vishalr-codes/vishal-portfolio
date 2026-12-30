@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vishal R. — Beyond the Interface
 
 A production-ready interactive developer portfolio built with **React 19, TypeScript, Vite, Framer Motion, Three.js / React Three Fiber, PDF.js**, and an **Express 5 + SQLite (`node:sqlite`)** backend with a private content management system.
@@ -57,3 +58,7 @@ npm run build   # Frontend TypeScript check, Vite build & robots/sitemap origin 
 - Set `COOKIE_SECURE=true` behind HTTPS.
 - Mount `DATA_DIR` on persistent disk storage so SQLite and uploads survive redeploys.
 - Uploaded certificate files remain inaccessible to the public until linked to a published certificate.
+=======
+# vishal-portfolio
+A modern, interactive developer portfolio showcasing my projects, technical skills, experience, certifications, and achievements through a creative UI/UX, immersive animations, and responsive design.
+>>>>>>> d6d763630fb15c8f8f6d8cce9c531d25d06ad169
