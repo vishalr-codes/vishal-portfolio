@@ -1,0 +1,33 @@
+{
+  "name": "vishal-beyond-the-interface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vishal R — Beyond the Interface. Premium interactive full-stack developer portfolio with private CMS.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "node --watch server/index.mjs",
+    "dev:web": "npm --prefix first run dev",
+    "build": "npm --prefix first install && npm --prefix first run build && node scripts/prepare-public.mjs",
+    "start": "node server/index.mjs",
+    "lint": "npm --prefix first run lint && node --check server/index.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.6",
+    "pdfjs-dist": "^6.5.438",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

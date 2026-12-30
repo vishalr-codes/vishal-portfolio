@@ -1,0 +1,121 @@
+/* ==========================================================
+   BEYOND THE INTERFACE — Design Tokens & Foundation
+   ========================================================== */
+
+:root {
+  /* Foundation palette */
+  --cream: #F5F1E8;
+  --beige: #E6DDCF;
+  --sand: #CBBBA0;
+  --charcoal: #1C1C1C;
+  --dark-grey: #2B2B2B;
+  --graphite: #333333;
+
+  /* Selective creative accents */
+  --blue: #526DFF;
+  --violet: #9876D5;
+  --amber: #D3A65C;
+  --turquoise: #48BDB4;
+  --coral: #D77C71;
+
+  /* Semantic tokens */
+  --ink: var(--charcoal);
+  --ink-soft: #57534C;
+  --ink-muted: #7A746A;
+  --surface: rgba(255, 253, 248, 0.58);
+  --surface-strong: #FBF8F1;
+  --surface-dark: #1C1C1C;
+  --hairline: rgba(28, 28, 28, 0.13);
+  --hairline-light: rgba(245, 241, 232, 0.16);
+  --shadow-soft: 0 18px 60px rgba(28, 28, 28, 0.07);
+  --shadow-lift: 0 32px 90px rgba(28, 28, 28, 0.14);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', 'Inter', system-ui, sans-serif;
+  --font-mono: 'Space Grotesk', 'Manrope', monospace;
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --max-width: 1480px;
+  --radius: 4px;
+  --radius-lg: 10px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-color: var(--sand) var(--cream);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 60% 40% at 88% 6%, rgba(82, 109, 255, 0.06), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 5% 42%, rgba(211, 166, 92, 0.09), transparent 70%),
+    var(--cream);
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+img, canvas, svg, video { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+h1, h2, h3, h4, h5, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+strong, b { font-weight: 700; }
+
+::selection { background: var(--charcoal); color: var(--cream); }
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 1rem;
+  z-index: 999;
+  padding: 0.75rem 1.25rem;
+  background: var(--charcoal);
+  color: var(--cream);
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 1rem; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

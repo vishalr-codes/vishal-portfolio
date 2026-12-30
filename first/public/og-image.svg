@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="a" cx="80%" cy="20%" r="60%"><stop offset="0%" stop-color="#526DFF" stop-opacity="0.22"/><stop offset="100%" stop-color="#526DFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx="10%" cy="90%" r="55%"><stop offset="0%" stop-color="#D3A65C" stop-opacity="0.25"/><stop offset="100%" stop-color="#D3A65C" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#F5F1E8"/>
+  <rect width="1200" height="630" fill="url(#a)"/>
+  <rect width="1200" height="630" fill="url(#b)"/>
+  <rect x="36" y="36" width="1128" height="558" fill="none" stroke="#1C1C1C" stroke-opacity="0.16"/>
+  <text x="96" y="150" font-family="monospace" font-size="20" letter-spacing="7" fill="#7A746A">BEYOND THE INTERFACE</text>
+  <text x="96" y="340" font-family="Georgia, serif" font-size="122" font-weight="600" letter-spacing="-4" fill="#1C1C1C">VISHAL R.</text>
+  <text x="96" y="420" font-family="Georgia, serif" font-style="italic" font-size="42" fill="#57534C">Building ideas. Engineering experiences.</text>
+  <text x="96" y="545" font-family="monospace" font-size="18" letter-spacing="4" fill="#7A746A">FULL-STACK DEVELOPER · AI EXPLORER · CLOUD TECHNOLOGY ENTHUSIAST</text>
+  <rect x="1075" y="96" width="16" height="16" fill="#526DFF"/>
+</svg>
